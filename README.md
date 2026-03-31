@@ -71,7 +71,8 @@ streamlit run app.py
 
 ## 👨‍💻 Author
 
-Farhan Tanvir
+# Farhan Tanvir
+
 GitHub: https://github.com/F-Type-Bugs
 
 LinkedIn: https://www.linkedin.com/in/farhan-tanvir-rafi/
